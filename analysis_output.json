@@ -1,0 +1,866 @@
+[
+  {
+    "box_id": "p0_b2",
+    "page_num": 0,
+    "x": 19.527603149414062,
+    "y": 24.498069763183594,
+    "width": 207.23800659179688,
+    "height": 268.43900299072266,
+    "original_text": "FRAKTAL LIMITED",
+    "font_size": 5.0,
+    "font_name": "ScalaSansOffc",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 78,
+    "max_lines": 44,
+    "max_font_size": 5.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b9",
+    "page_num": 0,
+    "x": 26.680892944335938,
+    "y": 189.3105926513672,
+    "width": 196.02699279785156,
+    "height": 94.53199768066406,
+    "original_text": "FRAKTAL LIMITED",
+    "font_size": 5.0,
+    "font_name": "ScalaSansOffc",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.12941176470588237,
+      0.09803921568627451,
+      0.0196078431372549
+    ],
+    "max_chars_per_line": 73,
+    "max_lines": 15,
+    "max_font_size": 5.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b26",
+    "page_num": 0,
+    "x": 237.5,
+    "y": 24.666015625,
+    "width": 291.20001220703125,
+    "height": 71.78900146484375,
+    "original_text": "SUBCLASS SPECIES CLASS ALIGNMENT BACKGROUND LEVEL PLAYER NAME Scribe Wizard Neutral Good Human 1 Will Byer —",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 91,
+    "max_lines": 9,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b27",
+    "page_num": 0,
+    "x": 236.5,
+    "y": 189.48101806640625,
+    "width": 332.635986328125,
+    "height": 77.8590087890625,
+    "original_text": "WEAPON ATTACKS WEAPON ATTACKS NAME ATK BONUS DAMAGE & TYPE PROPERTIES Quarterstaff +1 1d6 – 1 Bludgeoning Versatile (1d8) Dagger +3 1d4 + 1 Piercing Finesse, Light, Thrown  (Range 20/60)",
+    "font_size": 9.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.5607843137254902,
+      0.5058823529411764,
+      0.2823529411764706
+    ],
+    "max_chars_per_line": 69,
+    "max_lines": 7,
+    "max_font_size": 9.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b28",
+    "page_num": 0,
+    "x": 236.3489990234375,
+    "y": 279.197998046875,
+    "width": 169.04299926757812,
+    "height": 151.77301025390625,
+    "original_text": "FEATS FEATS SKILLED SKILLED You gain proficiency in three skills: History, Medicine,  and Nature (included in your skills). TOUGH TOUGH Your Hit Point maximum increases by an amount  equal to twice your character level when you gain  this feat (included in Hit Points). Whenever you gain a  character level thereafter, your Hit Point maximum  increases by an additional 2 Hit Points.",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9647058823529412,
+      0.803921568627451,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 39,
+    "max_lines": 15,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b29",
+    "page_num": 0,
+    "x": 416.3080139160156,
+    "y": 279.19903564453125,
+    "width": 152.82901000976562,
+    "height": 488.62298583984375,
+    "original_text": "CLASS FEATURES CLASS FEATURES SPELLCASTING SPELLCASTING As a student of arcane magic, you have  learned to cast spells. See the Play Guide for  the rules on spellcasting. The information  below details how you use those rules with  Wizard spells. \t Cantrips. \t Cantrips. You know three Wizard cantrips.  Take the Spell Cards that match the level 0  spells listed on your Cantrips & Prepared Spells  table. \t Spellbook. \t Spellbook. Your wizardly apprenticeship culmi- nated in the creation of your spellbook. It is a  Tiny object that weighs 3 pounds, contains 100  pages, and can be read only by you. \t The book contains the level 1 spells you know.  To make your spellbook, take the Spell Cards  that match the level 1 spells listed on your  Cantrips & Prepared Spells table. \t  Spell Slots. Spell Slots. You have two level 1 spell slots  for casting your level 1 spells. You regain all  expended spell slots when you finish a Long Rest. \t  Prepared Spells of Level 1+. Prepared Spells of Level 1+. To prepare the  spells that are available for you to cast with  this feature, choose four level 1 Spell Cards  from your spellbook; these are your prepared  spells. Set the other Spell Cards aside. \t  Changing Your Prepared Spells. Changing Your Prepared Spells. Whenever  you finish a Long Rest, you can change your  prepared spells, replacing any of the Spell Cards  with other Spell Cards from your spellbook. \t  Spellcasting Focus. Spellcasting Focus. You can use an Arcane  Focus or your spellbook as a Spellcasting Focus  for your Wizard spells.\t \t  Spellcasting Ability. Spellcasting Ability. Intelligence is your  spellcasting ability for your Wizard spells. ARCANE RECOVERY ARCANE RECOVERY You can regain some of your magical energy by  studying your spellbook. When you finish a Short  Rest, you can recover one expended level 1 spell  slot. Once you use this feature, you can’t do so  again until you finish a Long Rest.",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 36,
+    "max_lines": 50,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b30",
+    "page_num": 0,
+    "x": 236.3489990234375,
+    "y": 441.0899963378906,
+    "width": 169.04299926757812,
+    "height": 326.9950256347656,
+    "original_text": "SPECIES TRAITS SPECIES TRAITS As a Human, you have these special traits.\t \t  Resourceful Resourceful. You gain Heroic Inspiration whenever  you finish a Long Rest. \t Skillful (Sleight of Hand).  \t Skillful (Sleight of Hand). You gain proficiency in the  Sleight of Hand skill (included in your skills). \t  Versatile (Tough). Versatile (Tough). You gain the Tough feat (included  in Feats).",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9647058823529412,
+      0.803921568627451,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 39,
+    "max_lines": 34,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b31",
+    "page_num": 0,
+    "x": 128.5659942626953,
+    "y": 462.3590087890625,
+    "width": 95.69999694824219,
+    "height": 156.9739990234375,
+    "original_text": "WISDOM WISDOM MODIFIER SAVING THROW SAVING THROW ANIMAL HANDLING INSIGHT MEDICINE PERCEPTION SURVIVAL +3 +5 +3 +3 +5 +5 +5 SCORE 16",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.3568627450980392,
+      0.3058823529411765,
+      0.12941176470588237
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 16,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b32",
+    "page_num": 0,
+    "x": 128.5659942626953,
+    "y": 626.4240112304688,
+    "width": 95.69999694824219,
+    "height": 141.6610107421875,
+    "original_text": "CHARISMA CHARISMA MODIFIER SAVING THROW SAVING THROW DECEPTION INTIMIDATION PERFORMANCE PERSUASION +0 +0 +0 +0 +0 +0 SCORE 10",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 14,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b33",
+    "page_num": 0,
+    "x": 128.5659942626953,
+    "y": 297.74798583984375,
+    "width": 95.69999694824219,
+    "height": 157.9739990234375,
+    "original_text": "INTELLIGENCE INTELLIGENCE SAVING THROW SAVING THROW MODIFIER ARCANA HISTORY INVESTIGATION NATURE RELIGION +3 +5 +5 +5 +5 +5 +3 SCORE 16",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.6392156862745098,
+      0.5372549019607843,
+      0.13725490196078433
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 16,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b34",
+    "page_num": 0,
+    "x": 23.003000259399414,
+    "y": 297.74700927734375,
+    "width": 95.69999504089355,
+    "height": 101.989990234375,
+    "original_text": "STRENGTH STRENGTH MODIFIER SAVING THROW SAVING THROW ATHLETICS -1 -1 -1 SCORE 8",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 10,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b35",
+    "page_num": 0,
+    "x": 23.003000259399414,
+    "y": 691.6290283203125,
+    "width": 95.69999504089355,
+    "height": 76.1929931640625,
+    "original_text": "LANGUAGES LANGUAGES Common, Draconic,  Giant",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 7,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b36",
+    "page_num": 0,
+    "x": 23.003000259399414,
+    "y": 408.53302001953125,
+    "width": 95.69999504089355,
+    "height": 129.56695556640625,
+    "original_text": "DEXTERITY DEXTERITY MODIFIER SAVING THROW SAVING THROW ACROBATICS SLEIGHT OF HAND STEALTH +1 +1 +1 +3 +1 SCORE 13",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 13,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b37",
+    "page_num": 0,
+    "x": 23.003000259399414,
+    "y": 546.0,
+    "width": 95.69999504089355,
+    "height": 82.4219970703125,
+    "original_text": "CONSTITUTION CONSTITUTION MODIFIER SAVING THROW SAVING THROW +1 +1 SCORE 12",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 8,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b38",
+    "page_num": 0,
+    "x": 536.4180297851562,
+    "y": 144.3900146484375,
+    "width": 57.6719970703125,
+    "height": 40.95098876953125,
+    "original_text": "PROFICIENCY PROFICIENCY BONUS BONUS +2",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 13,
+    "max_lines": 4,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b39",
+    "page_num": 0,
+    "x": 310.7850036621094,
+    "y": 106.541015625,
+    "width": 217.91500854492188,
+    "height": 71.78900146484375,
+    "original_text": "FAILURES DEATH DEATH SAVES SAVES SUCCESSES CURRENT MAX MAX HIT POINTS HIT POINTS HIT DICE HIT DICE SPENT 1d6 9",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 68,
+    "max_lines": 9,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b40",
+    "page_num": 0,
+    "x": 92.20500183105469,
+    "y": 339.0069885253906,
+    "width": 24.192001342773438,
+    "height": 19.470001220703125,
+    "original_text": "SCORE 8",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b41",
+    "page_num": 0,
+    "x": 92.20500183105469,
+    "y": 449.00299072265625,
+    "width": 24.192001342773438,
+    "height": 19.470001220703125,
+    "original_text": "SCORE 13",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.5019607843137255,
+      0.4627450980392157,
+      0.30196078431372547
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b42",
+    "page_num": 0,
+    "x": 92.20500183105469,
+    "y": 586.5579833984375,
+    "width": 24.192001342773438,
+    "height": 19.47003173828125,
+    "original_text": "SCORE 12",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.7764705882352941,
+      0.6666666666666666,
+      0.21568627450980393
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b43",
+    "page_num": 0,
+    "x": 198.02499389648438,
+    "y": 335.06298828125,
+    "width": 24.192001342773438,
+    "height": 19.470001220703125,
+    "original_text": "SCORE 16",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.5176470588235295,
+      0.4745098039215686,
+      0.29411764705882354
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b44",
+    "page_num": 0,
+    "x": 198.02499389648438,
+    "y": 498.1789855957031,
+    "width": 24.192001342773438,
+    "height": 19.470001220703125,
+    "original_text": "SCORE 16",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.5176470588235295,
+      0.4745098039215686,
+      0.29411764705882354
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b45",
+    "page_num": 0,
+    "x": 198.02499389648438,
+    "y": 663.927001953125,
+    "width": 24.192001342773438,
+    "height": 19.469970703125,
+    "original_text": "SCORE 10",
+    "font_size": 6.0,
+    "font_name": "ArnoPro-Smbd",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.5607843137254902,
+      0.5058823529411764,
+      0.2823529411764706
+    ],
+    "max_chars_per_line": 7,
+    "max_lines": 2,
+    "max_font_size": 6.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b46",
+    "page_num": 0,
+    "x": 23.003000259399414,
+    "y": 636.81298828125,
+    "width": 95.69999504089355,
+    "height": 47.47900390625,
+    "original_text": "HEROIC HEROIC INSPIRATION INSPIRATION m",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 22,
+    "max_lines": 4,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b47",
+    "page_num": 0,
+    "x": 536.4180297851562,
+    "y": 24.7659912109375,
+    "width": 57.6719970703125,
+    "height": 34.10498046875,
+    "original_text": "SIZE SIZE Medium",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 13,
+    "max_lines": 3,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b48",
+    "page_num": 0,
+    "x": 536.4180297851562,
+    "y": 64.08502197265625,
+    "width": 57.6719970703125,
+    "height": 34.10498046875,
+    "original_text": "INITIATIVE INITIATIVE +1",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 13,
+    "max_lines": 3,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p0_b49",
+    "page_num": 0,
+    "x": 536.4180297851562,
+    "y": 103.40301513671875,
+    "width": 57.6719970703125,
+    "height": 35.77398681640625,
+    "original_text": "SPEED SPEED 30 Feet",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 13,
+    "max_lines": 3,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b0",
+    "page_num": 1,
+    "x": 28.555999755859375,
+    "y": 385.8999938964844,
+    "width": 195.70399475097656,
+    "height": 67.39999389648438,
+    "original_text": "armor  training proficiencies EQUIPMENT TRAINING & PROFICIENCIES EQUIPMENT TRAINING & PROFICIENCIES Light Medium Heavy Shields Simple weapons",
+    "font_size": 9.0,
+    "font_name": "ScalaSansScOffc-Bold",
+    "is_bold": true,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 41,
+    "max_lines": 6,
+    "max_font_size": 9.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b1",
+    "page_num": 1,
+    "x": 387.739990234375,
+    "y": 32.05999755859375,
+    "width": 195.7039794921875,
+    "height": 705.4400024414062,
+    "original_text": "EQUIPMENT EQUIPMENT WEAPONS WEAPONS You have the following armor and weapons, which are represented  on the other side of this Character Sheet: 2 Daggers Quarterstaff ADVENTURING GEAR ADVENTURING GEAR You have the following adventuring gear. \t Arcane Focus.  \t Arcane Focus. Your Arcane Focus takes the form of a Quarter- staff carved to channel arcane magic. \t Backpack.  \t Backpack. A Backpack holds up to 30 pounds within 1 cubic foot. \t Book.  \t Book. This Book contains occult nonfiction surrounding the  demon lord Demogorgon. If you consult the Book about its topic,  you gain a +5 bonus to Intelligence (Religion) checks you make  about that topic. \t Ink. \t Ink. Ink comes in a 1-ounce bottle, which provides enough ink  to write about 500 pages. \t Ink Pen.  \t Ink Pen. Using Ink, an Ink Pen is used to write or draw. \t  Lamp.  Lamp. A Lamp casts Bright Light in a 15-foot radius and Dim  Light for an additional 30 feet. \t Oil (10 Flasks).  \t Oil (10 Flasks). You douse a creature or object with Oil. When  you take the Attack action, you can replace one of your attacks  with throwing an Oil flask. Target one creature or object within  20 feet of yourself. The target must succeed on a Dexterity  saving throw (DC 8 plus your Dexterity modifier and Proficiency  Bonus) or be covered in oil. If the target takes Fire damage  before the oil dries (after 1 minute), the target takes an extra  5 Fire damage from burning oil. \t Parchment (10 Sheets). \t Parchment (10 Sheets). One sheet of Parchment can hold about  250 handwritten words. \t Robe.  \t Robe. A Robe has vocational or ceremonial significance. Some  events and locations admit only people wearing a Robe bearing  certain colors or symbols. \t Tinderbox.  \t Tinderbox. A Tinderbox is a small container holding flint, fire  steel, and tinder (usually dry cloth soaked in light oil) used  to kindle a fire. Using it to light a Candle, Lamp, Lantern, or  Torch—or anything else with exposed fuel—takes a Bonus Action.  Lighting any other fire takes 1 minute. Magic Item Attunement",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.792156862745098,
+      0.6784313725490196,
+      0.20784313725490197
+    ],
+    "max_chars_per_line": 46,
+    "max_lines": 73,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b2",
+    "page_num": 1,
+    "x": 235.75999450683594,
+    "y": 32.05999755859375,
+    "width": 140.47999572753906,
+    "height": 50.96002197265625,
+    "original_text": "GOLD GOLD Starting Current 55 GP",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.7803921568627451,
+      0.6509803921568628,
+      0.1450980392156863
+    ],
+    "max_chars_per_line": 33,
+    "max_lines": 5,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b3",
+    "page_num": 1,
+    "x": 28.555999755859375,
+    "y": 168.32000732421875,
+    "width": 195.70399475097656,
+    "height": 207.66000366210938,
+    "original_text": "CANTRIPS & PREPARED SPELLS CANTRIPS & PREPARED SPELLS Name Level 0 Light Mage Hand Ray of Frost Color Spray Jump 0 0 1 1 Magic Missile Mage Armor Sleep Thunderwave 1 1 1 1",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 46,
+    "max_lines": 21,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b4",
+    "page_num": 1,
+    "x": 28.555999755859375,
+    "y": 114.97998046875,
+    "width": 195.70399475097656,
+    "height": 43.5,
+    "original_text": "SPELL SLOTS SPELL SLOTS Level 1 Expended Total 2",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Book",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.9803921568627451,
+      0.8156862745098039,
+      0.15294117647058825
+    ],
+    "max_chars_per_line": 46,
+    "max_lines": 4,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  },
+  {
+    "box_id": "p1_b5",
+    "page_num": 1,
+    "x": 28.555999755859375,
+    "y": 32.05999755859375,
+    "width": 195.70399475097656,
+    "height": 72.135986328125,
+    "original_text": "SPELLCASTING ABILITY:  SPELLCASTING ABILITY:  WISDOM WISDOM Spellcasting Modifier\t +3 Spell Save DC\t 13 Spell Attack Bonus\t +5",
+    "font_size": 8.0,
+    "font_name": "BenguiatProITC-Medium",
+    "is_bold": false,
+    "is_italic": false,
+    "text_color": [
+      0.13725490196078433,
+      0.12156862745098039,
+      0.12549019607843137
+    ],
+    "background_color": [
+      0.792156862745098,
+      0.6862745098039216,
+      0.24705882352941178
+    ],
+    "max_chars_per_line": 46,
+    "max_lines": 7,
+    "max_font_size": 8.0,
+    "min_font_size": 5.0
+  }
+]

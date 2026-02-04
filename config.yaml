@@ -1,0 +1,168 @@
+# MasTranslator Configuration
+
+# Application Settings
+app:
+  name: MasTranslator
+  version: 1.0.0
+  debug: true
+  host: 0.0.0.0
+  port: 8000
+
+# LLM Configuration
+llm:
+  provider: ollama  # ollama, openai, anthropic
+  model: qwen2.5:7b  # Using your installed model (perfect for 6GB VRAM)
+  # Alternative models:
+  # - qwen2.5:14b-instruct-q4_K_M (larger, more capable)
+  # - mistral-nemo:12b-instruct-2407-q4_K_M
+  base_url: http://localhost:11434
+  timeout: 300  # seconds
+  temperature: 0.3  # Lower for more consistent translations
+  max_tokens: 2048
+  streaming: false
+
+# PDF Processing
+pdf:
+  max_file_size: 50  # MB
+  supported_formats:
+    - pdf
+  dpi: 300  # For rendering image-based PDFs
+  extract_images: true
+  preserve_fonts: true
+  compression: true
+
+# OCR Configuration
+ocr:
+  engine: easyocr  # easyocr, paddleocr, tesseract
+  languages:
+    - en
+    - es
+    - fr
+    - de
+    - it
+    - pt
+    - ru
+    - zh_sim
+    - zh_tra
+    - ja
+    - ko
+    - ar
+  gpu: true  # Use GPU acceleration
+  batch_size: 4
+  confidence_threshold: 0.5  # Minimum confidence for OCR results
+  paragraph_detection: true
+
+# Translation Settings
+translation:
+  chunk_size: 500  # Max characters per translation chunk
+  preserve_formatting: true
+  preserve_style: true
+  batch_size: 20  # Number of text blocks to translate at once (increased for complex documents)
+  retry_attempts: 3
+  retry_delay: 2  # seconds
+  context_window: 2  # Include N surrounding chunks for context
+  glossary_enabled: false
+
+# Overlay Rendering
+rendering:
+  overlay_mode: true  # Render translation on new layer
+  background_enabled: true
+  background_color: [255, 255, 255]  # RGB white
+  background_opacity: 1.0  # 0-1 (1.0 = fully opaque to hide original text)
+  text_color: [0, 0, 0]  # RGB black
+  font_family: Arial  # Default fallback font
+  font_size_scale: 1.0  # Scale factor for font sizes
+  line_spacing: 1.2
+  padding: 2  # Pixels around text background
+
+# LangGraph Workflow
+workflow:
+  enable_langgraph: true  # Set false for simple pipeline
+  checkpoint_enabled: true  # Save progress for resume
+  parallel_processing: true  # Process multiple pages in parallel
+  max_parallel_pages: 4
+  human_in_loop: false  # Pause for review before finalizing
+
+# Storage
+storage:
+  upload_dir: ./uploads
+  output_dir: ./outputs
+  temp_dir: ./temp
+  cleanup_after: 3600  # Delete files after N seconds (1 hour)
+  max_storage: 10000  # MB
+
+# Logging
+logging:
+  level: INFO  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: ./logs/mastranslator.log
+  max_size: 10  # MB
+  backup_count: 5
+
+# Security
+security:
+  max_requests_per_minute: 30
+  allowed_origins:
+    - http://localhost:3000
+    - http://localhost:5173
+  api_key_required: false
+  upload_scan: false  # Virus scan uploads
+
+# Performance
+performance:
+  cache_enabled: true
+  cache_ttl: 3600  # seconds
+  cache_max_size: 1000  # MB
+  worker_threads: 4
+  gpu_memory_fraction: 0.9  # Reserve 90% GPU memory
+
+# Language Pairs
+languages:
+  supported:
+    - code: en
+      name: English
+    - code: es
+      name: Spanish
+    - code: fr
+      name: French
+    - code: de
+      name: German
+    - code: it
+      name: Italian
+    - code: pt
+      name: Portuguese
+    - code: ru
+      name: Russian
+    - code: zh
+      name: Chinese
+    - code: ja
+      name: Japanese
+    - code: ko
+      name: Korean
+    - code: ar
+      name: Arabic
+    - code: hi
+      name: Hindi
+    - code: tr
+      name: Turkish
+    - code: pl
+      name: Polish
+    - code: nl
+      name: Dutch
+    - code: sv
+      name: Swedish
+    - code: no
+      name: Norwegian
+    - code: da
+      name: Danish
+    - code: fi
+      name: Finnish
+
+# Feature Flags
+features:
+  enable_image_pdfs: true
+  enable_batch_processing: true
+  enable_progress_tracking: true
+  enable_quality_check: false
+  enable_terminology_extraction: false
+  enable_style_transfer: true
