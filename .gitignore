@@ -98,6 +98,9 @@ Thumbs.db
 desktop.ini
 
 # Data
+
+# Archive (old test files and docs)
+archive/
 *.db
 *.sqlite
 *.sqlite3
